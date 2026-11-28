@@ -64,6 +64,8 @@ nav a:hover { color: var(--accent); }
 .stat { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 18px 14px; text-align: center; display: flex; flex-direction: column; justify-content: center; }
 .stat b { display: block; font-size: 24px; color: var(--navy); }
 .stat span { font-size: 14px; color: var(--muted); }
+.toolline { margin: 18px 0 0; text-align: center; font-size: 15px; color: var(--muted); }
+.toolline b { color: var(--navy); font-weight: 600; }
 
 /* Sections */
 section { padding: 64px 0; }
