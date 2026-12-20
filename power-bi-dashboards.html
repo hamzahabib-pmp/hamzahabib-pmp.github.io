@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Research Dashboards in Power BI | Hamza Habib</title>
-<meta name="description" content="Power BI dashboards for research grants, funding and publications at LUMS.">
+<title>Dashboards in Power BI and Excel | Hamza Habib</title>
+<meta name="description" content="Power BI and Excel dashboards for research grants, publications, startups, admissions and teaching workload at LUMS.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -16,39 +16,56 @@
 </div></header>
 <div class="case-head"><div class="wrap">
 <a class="back" href="index.html#work">← All Work</a>
-<h1>Research Dashboards in Power BI</h1>
-<p>University leadership kept asking the same questions. How many grants did we submit? How much funding did we win? Which departments are most active? I built a set of Power BI dashboards so they could answer these questions themselves.</p>
-<div class="facts"><span><b>Organisation:</b> LUMS, Pakistan</span><span><b>Role:</b> Head of Research Operations</span><span><b>Tools:</b> Power BI, DAX, Power Query, Scopus</span></div>
+<h1>Dashboards in Power BI and Excel</h1>
+<p>University leadership kept asking the same questions. How many grants did we submit? How much funding did we win? How are our startups doing? How much is each faculty member teaching? I built dashboards so they could answer these questions themselves, first in Excel and later in Power BI.</p>
+<div class="facts"><span><b>Organisation:</b> LUMS, Pakistan</span><span><b>Role:</b> Head of Research Operations</span><span><b>Tools:</b> Power BI, DAX, Power Query, Excel, Scopus</span></div>
 </div></div>
 <div class="case"><div class="wrap">
 <div class="text">
 <h2>The Challenge</h2>
-<p>Research data sat in several places: the grants register, finance records and publication lists. Every board meeting meant days of pulling numbers together by hand, and by the time a report was ready, the figures were already out of date.</p>
+<p>Data sat in several places: the grants register, finance records, publication lists, admissions files and course records. Every board meeting meant days of pulling numbers together by hand, and by the time a report was ready, the figures were already out of date.</p>
 
 <h2>What I Built</h2>
-<p>Two main dashboards, refreshed from the same data the office used every day.</p>
+<p>I started with Excel dashboards using pivot tables, charts and slicers. As the data grew, I moved the main reporting to Power BI.</p>
 <ul>
-<li><b>Key Research Indicators.</b> Grants submitted and approved, funds requested and awarded, overheads, award rate and per-faculty figures, year by year from 2017 to 2023.</li>
-<li><b>Publications.</b> Ten years of publications from Scopus, broken down by school, department and type, including the share of papers published in the top 10% of journals.</li>
+<li><b>Key Research Indicators (Power BI).</b> Grants submitted and approved, funds requested and awarded, overheads, funds received and per-faculty figures, year by year.</li>
+<li><b>Publications (Power BI).</b> Ten years of publications from Scopus, by school, department and type, including the share of papers in the top 10% of journals.</li>
+<li><b>Startup Incubator (Power BI).</b> Startups by batch, their status, founders by gender, funds raised and annual revenue.</li>
+<li><b>Admissions Statistics (Excel).</b> Five years of undergraduate admissions: offers, payments, withdrawals, financial aid, gender, city and academic background.</li>
+<li><b>Faculty Teaching Workload (Excel).</b> Courses, sections, credit hours and enrolments by designation, school and department.</li>
 </ul>
-<p>Every page can be filtered by school, department, year, sponsor and funding source, so a dean can look at their own area in a couple of clicks.</p>
+<p>Every dashboard can be filtered by school, department, year and more, so a dean can look at their own area in a couple of clicks.</p>
 </div>
 
 <div class="numbers">
-<div><b>2,448</b><span>Grant applications tracked</span></div>
-<div><b>PKR 7.2bn</b><span>Funding approved</span></div>
-<div><b>64%</b><span>Award rate</span></div>
-<div><b>3,005</b><span>Publications analysed</span></div>
+<div><b>2,574</b><span>Grant applications tracked</span></div>
+<div><b>PKR 6.6bn</b><span>Funding approved</span></div>
+<div><b>3,342</b><span>Publications analysed</span></div>
+<div><b>79</b><span>Startups tracked</span></div>
 </div>
 
-<figure><img src="lums-research-dashboard.png" alt="Key Research Indicators dashboard">
-<figcaption>Key Research Indicators dashboard. Researcher and sponsor names are hidden.</figcaption></figure>
+<div class="text"><h2>Power BI Dashboards</h2></div>
 
-<figure><img src="lums-publications-dashboard.png" alt="Publications dashboard">
-<figcaption>Publications dashboard, using data extracted from Scopus.</figcaption></figure>
+<figure><img src="lums-research-dashboard.png" alt="Key Research Indicators dashboard in Power BI">
+<figcaption>Key Research Indicators, 2018 to 2023. Donor and researcher names are hidden.</figcaption></figure>
+
+<figure><img src="lums-publications-dashboard.png" alt="Publications dashboard in Power BI">
+<figcaption>Publications dashboard, 2015 to 2024, using data extracted from Scopus.</figcaption></figure>
 
 <figure><img src="lums-publications-breakdown.png" alt="Publications by department and type">
 <figcaption>Publications by type, school and department.</figcaption></figure>
+
+<figure><img src="nic-startups-dashboard.png" alt="Startup incubator dashboard in Power BI">
+<figcaption>Startup incubator dashboard. Company names and revenue by company are hidden.</figcaption></figure>
+
+<div class="text"><h2>Excel Dashboards</h2>
+<p>Before Power BI, I built these in Excel with pivot tables, pivot charts and slicers. They did the same job: one place to see the numbers and filter them.</p></div>
+
+<figure><img src="lums-admissions-dashboard.png" alt="Admissions statistics dashboard in Excel">
+<figcaption>Admissions statistics for admitted undergraduate students, 2010 to 2015.</figcaption></figure>
+
+<figure><img src="lums-teaching-workload-dashboard.png" alt="Faculty teaching workload dashboard in Excel">
+<figcaption>Faculty teaching workload, 2010 to 2016. Faculty names are hidden.</figcaption></figure>
 
 <div class="text">
 <h2>The Result</h2>
@@ -56,8 +73,11 @@
 
 <h2>What I Learned</h2>
 <p>A dashboard is only as good as the data behind it. Most of the real work was making the grants register clean and consistent first, which is why the <a href="games-grants-system.html">SharePoint register and GAMES</a> came before the charts.</p>
-<p class="note">I am taking the Microsoft PL-300 Power BI Data Analyst exam in December 2026.</p>
+<p class="note">I am a Microsoft Certified Power BI Data Analyst Associate (PL-300), December 2026.</p>
 </div>
+
+<figure><img src="pl-300-certificate.png" alt="Microsoft Certified: Power BI Data Analyst Associate certificate">
+<figcaption>Microsoft Certified: Power BI Data Analyst Associate, earned December 2026.</figcaption></figure>
 </div></div>
 <footer><div class="wrap"><span>© 2026 Hamza Habib · Liverpool, UK</span><a href="index.html#contact">Get in Touch</a></div></footer>
 </body>
